@@ -1,0 +1,6 @@
+{
+  "name": "Sabores da SIEVA",
+  "description": "Catálogo digital de bolos personalizados e coffee break em Luanda, Angola.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
